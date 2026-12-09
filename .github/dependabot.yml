@@ -13,7 +13,7 @@ updates:
     patterns: ["*"]
     multi-ecosystem-group: code-weekly
     cooldown:
-      default-days: 7
+      default-days: 3
   - package-ecosystem: cargo
     directory: /editors/zed
     allow:
@@ -21,7 +21,7 @@ updates:
     patterns: ["*"]
     multi-ecosystem-group: code-weekly
     cooldown:
-      default-days: 7
+      default-days: 3
   # This also refreshes SHA-only rust-toolchain pins. Keep them without a v1
   # comment because upstream moves that tag instead of publishing fixed releases.
   - package-ecosystem: github-actions
@@ -34,7 +34,7 @@ updates:
     cooldown:
       # Dependabot truncates git tag timestamps to dates. Allow an extra day
       # beyond workflow-validation's seven-day commit-age minimum.
-      default-days: 8
+      default-days: 3
     groups:
       ci-weekly:
         patterns:
@@ -46,7 +46,7 @@ updates:
     patterns: ["*"]
     multi-ecosystem-group: code-weekly
     cooldown:
-      default-days: 7
+      default-days: 3
     ignore:
       - dependency-name: syn
         update-types:
