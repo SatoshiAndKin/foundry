@@ -3,8 +3,6 @@ name: CI Tempo
 permissions: {}
 
 on:
-  push:
-    branches: [master]
   pull_request:
   schedule:
     - cron: "0 2 * * *" # Run daily at 2 AM UTC (offset from other nightlies)
