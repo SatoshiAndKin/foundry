@@ -523,26 +523,22 @@ fn redacted_url(raw: &str) -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use mpp::protocol::core::{Base64UrlJson, IntentName, MethodName};
+    use mpp::protocol::core::Base64UrlJson;
 
     fn challenge(method: &str, intent: &str) -> PaymentChallenge {
-        PaymentChallenge {
-            id: "test".to_owned(),
-            realm: "rpc.example".to_owned(),
-            method: MethodName::new(method),
-            intent: IntentName::new(intent),
-            request: Base64UrlJson::from_value(&serde_json::json!({
+        PaymentChallenge::new(
+            "test",
+            "rpc.example",
+            method,
+            intent,
+            Base64UrlJson::from_value(&serde_json::json!({
                 "amount": "1",
                 "currency": "0x20c0000000000000000000000000000000000000",
                 "recipient": "0x0000000000000000000000000000000000000001",
                 "methodDetails": {"chainId": 42431}
             }))
             .unwrap(),
-            expires: None,
-            description: None,
-            digest: None,
-            opaque: None,
-        }
+        )
     }
 
     #[test]
