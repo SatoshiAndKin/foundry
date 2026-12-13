@@ -17,18 +17,6 @@ on:
       - "crates/forge/src/opts.rs"
       - "crates/forge/tests/cli/lsp.rs"
       - "crates/forge/tests/support/lsp_client.rs"
-  push:
-    branches: [master]
-    paths:
-      - "editors/**"
-      - ".github/workflows/editors.yml"
-      - "Cargo.toml"
-      - "Cargo.lock"
-      - "rustfmt.toml"
-      - "crates/forge/Cargo.toml"
-      - "crates/forge/src/cmd/lsp.rs"
-      - "crates/forge/src/cmd/lsp/**"
-      - "crates/forge/src/opts.rs"
   workflow_dispatch:
 
 concurrency:
