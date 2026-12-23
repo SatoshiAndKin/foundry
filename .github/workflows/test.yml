@@ -194,5 +194,4 @@ jobs:
           if [[ -n "$NEXTEST_PARTITION" ]]; then
             args+=(--partition "$NEXTEST_PARTITION")
           fi
-          args+=(--no-fail-fast)
-          cargo nextest run --locked --features base,monad --profile ci "${args[@]}"
+          cargo nextest run --fail-fast --locked --features base,monad --profile ci "${args[@]}"
