@@ -593,6 +593,9 @@ snapbox = { version = "1.2", features = ["json", "regex", "term-svg"] }
 idna_adapter = "=1.1.0"
 
 [patch.crates-io]
+alloy-transport-http = { git = "https://github.com/SatoshiAndKin/alloy.git", rev = "48b59055433891643027068d5703bcc3cc144d86" }
+reqwest-0_12 = { package = "reqwest", git = "https://github.com/SatoshiAndKin/reqwest.git", rev = "b20469b7670253f318d238b84852cf36a558d9c1" }
+reqwest-0_13 = { package = "reqwest", git = "https://github.com/SatoshiAndKin/reqwest.git", rev = "b5628aab0d0a7138dda27813edca292837df748c" }
 solar-compiler = { git = "https://github.com/paradigmxyz/solar", rev = "2287a3a8e737a98a32bdff3f8724468ec4488160" }
 solar-cli = { git = "https://github.com/paradigmxyz/solar", rev = "2287a3a8e737a98a32bdff3f8724468ec4488160" }
 solar-lsp = { git = "https://github.com/paradigmxyz/solar", rev = "2287a3a8e737a98a32bdff3f8724468ec4488160" }
