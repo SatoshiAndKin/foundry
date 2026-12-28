@@ -135,7 +135,7 @@ mod optimism {
             if let AnyTxEnvelope::Unknown(unknown) = &*tx.inner.inner
                 && unknown.ty() == DEPOSIT_TX_TYPE_ID
             {
-                let mut fields = unknown.inner.fields.clone();
+                let mut fields = unknown.inner.fields().clone();
                 fields.insert("from".to_string(), serde_json::to_value(tx.from())?);
                 let deposit_tx: TxDeposit = fields
                     .deserialize_into()
