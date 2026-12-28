@@ -365,28 +365,28 @@ svm = { package = "svm-rs", version = "0.5.30", default-features = false, featur
 ] }
 
 ## alloy
-alloy-consensus = { version = "2.5.0", default-features = false }
-alloy-contract = { version = "2.5.0", default-features = false }
-alloy-eips = { version = "2.5.0", default-features = false }
-alloy-eip5792 = { version = "2.5.0", default-features = false }
-alloy-ens = { version = "2.5.0", default-features = false }
-alloy-genesis = { version = "2.5.0", default-features = false }
-alloy-json-rpc = { version = "2.5.0", default-features = false }
-alloy-network = { version = "2.5.0", default-features = false }
-alloy-provider = { version = "2.5.0", default-features = false }
-alloy-pubsub = { version = "2.5.0", default-features = false }
-alloy-rpc-client = { version = "2.5.0", default-features = false }
-alloy-rpc-types = { version = "2.5.0", default-features = true }
-alloy-rpc-types-beacon = { version = "2.5.0", default-features = true }
-alloy-rpc-types-engine = { version = "2.5.0", default-features = false }
-alloy-rpc-types-eth = { version = "2.5.0", default-features = false }
-alloy-rpc-types-mev = { version = "2.5.0", default-features = false }
-alloy-serde = { version = "2.5.0", default-features = false }
-alloy-signer = { version = "2.5.0", default-features = false }
-alloy-signer-local = { version = "2.5.0", default-features = false }
-alloy-transport = { version = "2.5.0", default-features = false }
-alloy-transport-ipc = { version = "2.5.0", default-features = false }
-alloy-transport-ws = { version = "2.5.0", default-features = false }
+alloy-consensus = { version = "2.9.1", default-features = false }
+alloy-contract = { version = "2.9.1", default-features = false }
+alloy-eips = { version = "2.9.1", default-features = false }
+alloy-eip5792 = { version = "2.9.1", default-features = false }
+alloy-ens = { version = "2.9.1", default-features = false }
+alloy-genesis = { version = "2.9.1", default-features = false }
+alloy-json-rpc = { version = "2.9.1", default-features = false }
+alloy-network = { version = "2.9.1", default-features = false }
+alloy-provider = { version = "2.9.1", default-features = false }
+alloy-pubsub = { version = "2.9.1", default-features = false }
+alloy-rpc-client = { version = "2.9.1", default-features = false }
+alloy-rpc-types = { version = "2.9.1", default-features = true }
+alloy-rpc-types-beacon = { version = "2.9.1", default-features = true }
+alloy-rpc-types-engine = { version = "2.9.1", default-features = false }
+alloy-rpc-types-eth = { version = "2.9.1", default-features = false }
+alloy-rpc-types-mev = { version = "2.9.1", default-features = false }
+alloy-serde = { version = "2.9.1", default-features = false }
+alloy-signer = { version = "2.9.1", default-features = false }
+alloy-signer-local = { version = "2.9.1", default-features = false }
+alloy-transport = { version = "2.9.1", default-features = false }
+alloy-transport-ipc = { version = "2.9.1", default-features = false }
+alloy-transport-ws = { version = "2.9.1", default-features = false }
 alloy-hardforks = { version = "0.4.8", default-features = false }
 alloy-op-hardforks = { version = "0.5.0", default-features = false }
 
@@ -420,7 +420,7 @@ alloy-op-evm = "0.32.0"
 # revm
 revm = { version = "43.0.2", default-features = false }
 revm-inspectors = { version = "0.44.1", features = ["serde"] }
-op-revm = { git = "https://github.com/foundry-rs/optimism", rev = "206d26cedb9d861b983d89fc71e1122187dfa877", default-features = false }
+op-revm = { git = "https://github.com/foundry-rs/optimism", rev = "502f4baaaf7eb90d1e57919c4f0d3e1a6226df6c", default-features = false }
 
 ## cli
 anstream = "1.0"
@@ -593,7 +593,7 @@ snapbox = { version = "1.2", features = ["json", "regex", "term-svg"] }
 idna_adapter = "=1.1.0"
 
 [patch.crates-io]
-alloy-transport-http = { git = "https://github.com/SatoshiAndKin/alloy.git", rev = "48b59055433891643027068d5703bcc3cc144d86" }
+alloy-transport-http = { git = "https://github.com/SatoshiAndKin/alloy.git", rev = "1ccbac1efc1178ef26b7e16ed331e508bff82151" }
 reqwest-0_12 = { package = "reqwest", git = "https://github.com/SatoshiAndKin/reqwest.git", rev = "b20469b7670253f318d238b84852cf36a558d9c1" }
 reqwest-0_13 = { package = "reqwest", git = "https://github.com/SatoshiAndKin/reqwest.git", rev = "b5628aab0d0a7138dda27813edca292837df748c" }
 solar-compiler = { git = "https://github.com/paradigmxyz/solar", rev = "2287a3a8e737a98a32bdff3f8724468ec4488160" }
@@ -656,11 +656,11 @@ syn-solidity = { git = "https://github.com/alloy-rs/core", rev = "6766ed3332923e
 # alloy-evm = { git = "https://github.com/paradigmxyz/evm.git", rev = "04d8e4a" }
 
 ## op-revm / op-alloy / alloy-op-evm
-alloy-op-evm = { git = "https://github.com/foundry-rs/optimism", rev = "206d26cedb9d861b983d89fc71e1122187dfa877" }
-op-alloy-consensus = { git = "https://github.com/foundry-rs/optimism", rev = "206d26cedb9d861b983d89fc71e1122187dfa877" }
-op-alloy-network = { git = "https://github.com/foundry-rs/optimism", rev = "206d26cedb9d861b983d89fc71e1122187dfa877" }
-op-alloy-rpc-types = { git = "https://github.com/foundry-rs/optimism", rev = "206d26cedb9d861b983d89fc71e1122187dfa877" }
-alloy-op-hardforks = { git = "https://github.com/foundry-rs/optimism", rev = "206d26cedb9d861b983d89fc71e1122187dfa877" }
+alloy-op-evm = { git = "https://github.com/foundry-rs/optimism", rev = "502f4baaaf7eb90d1e57919c4f0d3e1a6226df6c" }
+op-alloy-consensus = { git = "https://github.com/foundry-rs/optimism", rev = "502f4baaaf7eb90d1e57919c4f0d3e1a6226df6c" }
+op-alloy-network = { git = "https://github.com/foundry-rs/optimism", rev = "502f4baaaf7eb90d1e57919c4f0d3e1a6226df6c" }
+op-alloy-rpc-types = { git = "https://github.com/foundry-rs/optimism", rev = "502f4baaaf7eb90d1e57919c4f0d3e1a6226df6c" }
+alloy-op-hardforks = { git = "https://github.com/foundry-rs/optimism", rev = "502f4baaaf7eb90d1e57919c4f0d3e1a6226df6c" }
 
 ## tempo — unify crates.io versions (pulled by mpp/foundry-wallets) with git rev
 tempo-primitives = { git = "https://github.com/tempoxyz/tempo", rev = "2c25f7cd8267b205a6b95e08bbc73baf887bea88" }
